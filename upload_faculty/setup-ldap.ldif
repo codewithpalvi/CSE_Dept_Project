@@ -1,0 +1,11 @@
+dn: ou=people,dc=gndec,dc=local
+objectClass: organizationalUnit
+ou: people
+
+dn: uid=jdoe,ou=people,dc=gndec,dc=local
+objectClass: inetOrgPerson
+uid: jdoe
+cn: John Doe
+sn: Doe
+mail: jdoe@gndec.ac.in
+userPassword: Faculty@123

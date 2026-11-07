@@ -1,0 +1,13 @@
+# Configuration files containing credentials
+**/config.php
+
+# Backup files
+**/*.bak
+
+# LDAP testing files
+**/ldap-bind-check.php
+**/ldap-check.php
+**/ldap-user-check.php
+
+# Database testing files
+**/test-db.php

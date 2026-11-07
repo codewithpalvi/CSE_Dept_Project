@@ -1,0 +1,4 @@
+# Block sensitive project files from the browser
+<FilesMatch "(\.(sql|ldif|bak|yml|yaml|log)$|^Dockerfile$)">
+    Require all denied
+</FilesMatch>

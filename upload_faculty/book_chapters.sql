@@ -1,0 +1,15 @@
+USE gndec_portal;
+
+CREATE TABLE IF NOT EXISTS book_chapters (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    uid VARCHAR(100) NOT NULL,
+    book_title VARCHAR(255) NOT NULL,
+    chapter_title VARCHAR(255) NOT NULL,
+    authors TEXT NULL,
+    editor VARCHAR(255) NULL,
+    isbn VARCHAR(100) NULL,
+    chapter_file VARCHAR(255) NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    INDEX idx_uid (uid)
+);
